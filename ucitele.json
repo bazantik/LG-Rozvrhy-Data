@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-29T14:18:37Z",
+    "last_updated": "2026-11-29T20:18:12Z",
     "days_off": {
         "Actual": {},
         "Next": {}
@@ -1714,6 +1714,18 @@
             {
                 "week": "Actual",
                 "class_name": "4.A",
+                "subject": "Český jazyk a literatura",
+                "subject_abbrev": "Čj",
+                "teacher_abbrev": "KA",
+                "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
+                "room_abbrev": "uD-Z",
+                "day": "26.11.2026 (čtvrtek)",
+                "time": "2 (8:35 - 9:20)",
+                "group": ""
+            },
+            {
+                "week": "Actual",
+                "class_name": "4.A",
                 "subject": "Latina",
                 "subject_abbrev": "Lat",
                 "teacher_abbrev": "KA",
@@ -1734,18 +1746,6 @@
                 "day": "26.11.2026 (čtvrtek)",
                 "time": "11:20 - 12:05",
                 "group": "Lat - Latina"
-            },
-            {
-                "week": "Actual",
-                "class_name": "4.A",
-                "subject": "Český jazyk a literatura",
-                "subject_abbrev": "Čj",
-                "teacher_abbrev": "KA",
-                "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
-                "room_abbrev": "uD-Z",
-                "day": "26.11.2026 (čtvrtek)",
-                "time": "2 (8:35 - 9:20)",
-                "group": ""
             },
             {
                 "week": "Actual",
@@ -2092,7 +2092,7 @@
                 "room": "4C - kmenová třídy 4.C (2.patro)",
                 "room_abbrev": "4C",
                 "day": "30.11.2026 (pondělí)",
-                "time": "6 (12:20 - 13:05)",
+                "time": "3 (9:30 - 10:15)",
                 "group": ""
             },
             {
@@ -9746,18 +9746,6 @@
             {
                 "week": "Actual",
                 "class_name": "4.C",
-                "subject": "Matematika",
-                "subject_abbrev": "M",
-                "teacher_abbrev": "VA",
-                "room": "4C - kmenová třídy 4.C (2.patro)",
-                "room_abbrev": "4C",
-                "day": "26.11.2026 (čtvrtek)",
-                "time": "1 (7:45 - 8:30)",
-                "group": ""
-            },
-            {
-                "week": "Actual",
-                "class_name": "4.C",
                 "subject": "Třídnická hodina",
                 "subject_abbrev": "Th",
                 "teacher_abbrev": "VA",
@@ -9765,6 +9753,18 @@
                 "room_abbrev": "4C",
                 "day": "26.11.2026 (čtvrtek)",
                 "time": "4 (10:35 - 11:20)",
+                "group": ""
+            },
+            {
+                "week": "Actual",
+                "class_name": "4.C",
+                "subject": "Matematika",
+                "subject_abbrev": "M",
+                "teacher_abbrev": "VA",
+                "room": "4C - kmenová třídy 4.C (2.patro)",
+                "room_abbrev": "4C",
+                "day": "26.11.2026 (čtvrtek)",
+                "time": "1 (7:45 - 8:30)",
                 "group": ""
             },
             {
@@ -9989,11 +9989,11 @@
                 "subject": "Matematika",
                 "subject_abbrev": "M",
                 "teacher_abbrev": "VA",
-                "room": "4C - kmenová třídy 4.C (2.patro)",
-                "room_abbrev": "4C",
+                "room": "2C - kmenová třídy 2.C (1.patro)",
+                "room_abbrev": "2C",
                 "day": "30.11.2026 (pondělí)",
-                "time": "8 (14:00 - 14:45)",
-                "group": "2-sk - 2.skupina"
+                "time": "7 (13:10 - 13:55)",
+                "group": "1-sk - 1.skupina"
             },
             {
                 "week": "Next",
@@ -10001,11 +10001,11 @@
                 "subject": "Matematika",
                 "subject_abbrev": "M",
                 "teacher_abbrev": "VA",
-                "room": "4C - kmenová třídy 4.C (2.patro)",
-                "room_abbrev": "4C",
+                "room": "2C - kmenová třídy 2.C (1.patro)",
+                "room_abbrev": "2C",
                 "day": "30.11.2026 (pondělí)",
-                "time": "9 (14:45 - 15:30)",
-                "group": "1-sk - 1.skupina"
+                "time": "6 (12:20 - 13:05)",
+                "group": "2-sk - 2.skupina"
             },
             {
                 "week": "Next",
@@ -16349,11 +16349,11 @@
                 "subject": "Biologie",
                 "subject_abbrev": "Bi",
                 "teacher_abbrev": "HO",
-                "room": "lab - laboratoř Bi-Ch (2.patro)",
-                "room_abbrev": "lab",
+                "room": "4C - kmenová třídy 4.C (2.patro)",
+                "room_abbrev": "4C",
                 "day": "30.11.2026 (pondělí)",
-                "time": "8 (14:00 - 14:45)",
-                "group": "1-sk - 1.skupina"
+                "time": "7 (13:10 - 13:55)",
+                "group": "2-sk - 2.skupina"
             },
             {
                 "week": "Next",
@@ -16361,11 +16361,11 @@
                 "subject": "Biologie",
                 "subject_abbrev": "Bi",
                 "teacher_abbrev": "HO",
-                "room": "lab - laboratoř Bi-Ch (2.patro)",
-                "room_abbrev": "lab",
+                "room": "4C - kmenová třídy 4.C (2.patro)",
+                "room_abbrev": "4C",
                 "day": "30.11.2026 (pondělí)",
-                "time": "9 (14:45 - 15:30)",
-                "group": "2-sk - 2.skupina"
+                "time": "6 (12:20 - 13:05)",
+                "group": "1-sk - 1.skupina"
             },
             {
                 "week": "Next",
@@ -18709,31 +18709,7 @@
                 "teacher_abbrev": "BM",
                 "room": "2A - kmenová třídy 2.A (1.patro)",
                 "room_abbrev": "2A",
-                "day": "30.11.2026 (pondělí)",
-                "time": "6 (12:20 - 13:05)",
-                "group": ""
-            },
-            {
-                "week": "Next",
-                "class_name": "2.A",
-                "subject": "Dějepis",
-                "subject_abbrev": "D",
-                "teacher_abbrev": "BM",
-                "room": "2A - kmenová třídy 2.A (1.patro)",
-                "room_abbrev": "2A",
                 "day": "2.12.2026 (středa)",
-                "time": "2 (8:35 - 9:20)",
-                "group": ""
-            },
-            {
-                "week": "Next",
-                "class_name": "2.B",
-                "subject": "Dějepis",
-                "subject_abbrev": "D",
-                "teacher_abbrev": "BM",
-                "room": "2B - kmenová třídy 2.B (2.patro)",
-                "room_abbrev": "2B",
-                "day": "30.11.2026 (pondělí)",
                 "time": "2 (8:35 - 9:20)",
                 "group": ""
             },
@@ -18747,18 +18723,6 @@
                 "room_abbrev": "2B",
                 "day": "3.12.2026 (čtvrtek)",
                 "time": "4 (10:35 - 11:20)",
-                "group": ""
-            },
-            {
-                "week": "Next",
-                "class_name": "3.A",
-                "subject": "Základy společenských věd",
-                "subject_abbrev": "Zsv",
-                "teacher_abbrev": "BM",
-                "room": "3A - kmenová třídy 3.A (2.patro)",
-                "room_abbrev": "3A",
-                "day": "30.11.2026 (pondělí)",
-                "time": "7 (13:10 - 13:55)",
                 "group": ""
             },
             {
@@ -18985,32 +18949,8 @@
                 "teacher_abbrev": "BM",
                 "room": "4C - kmenová třídy 4.C (2.patro)",
                 "room_abbrev": "4C",
-                "day": "30.11.2026 (pondělí)",
-                "time": "3 (9:30 - 10:15)",
-                "group": ""
-            },
-            {
-                "week": "Next",
-                "class_name": "4.C",
-                "subject": "Základy společenských věd",
-                "subject_abbrev": "Zsv",
-                "teacher_abbrev": "BM",
-                "room": "4C - kmenová třídy 4.C (2.patro)",
-                "room_abbrev": "4C",
                 "day": "3.12.2026 (čtvrtek)",
                 "time": "3 (9:30 - 10:15)",
-                "group": ""
-            },
-            {
-                "week": "Next",
-                "class_name": "5.C",
-                "subject": "Základy společenských věd",
-                "subject_abbrev": "Zsv",
-                "teacher_abbrev": "BM",
-                "room": "uB-C - kmenová třídy 5.C (2.patro)",
-                "room_abbrev": "uB-C",
-                "day": "30.11.2026 (pondělí)",
-                "time": "5 (11:30 - 12:15)",
                 "group": ""
             },
             {
@@ -20122,7 +20062,7 @@
                 "room": "2B - kmenová třídy 2.B (2.patro)",
                 "room_abbrev": "2B",
                 "day": "30.11.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
+                "time": "2 (8:35 - 9:20)",
                 "group": ""
             },
             {
