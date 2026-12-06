@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05T22:18:23Z",
+    "last_updated": "2026-12-06T14:27:52Z",
     "days_off": {
         "Actual": {},
         "Next": {}
@@ -1047,6 +1047,18 @@
                 "subject": "Základy společenských věd",
                 "subject_abbrev": "Zsv",
                 "teacher_abbrev": "JN",
+                "room": "ufy - kmenová třídy 6.C (přízemí)",
+                "room_abbrev": "ufy",
+                "day": "8.12.2026 (úterý)",
+                "time": "7 (13:10 - 13:55)",
+                "group": ""
+            },
+            {
+                "week": "Next",
+                "class_name": "2.A",
+                "subject": "Základy společenských věd",
+                "subject_abbrev": "Zsv",
+                "teacher_abbrev": "JN",
                 "room": "2A - kmenová třídy 2.A (1.patro)",
                 "room_abbrev": "2A",
                 "day": "9.12.2026 (středa)",
@@ -1375,42 +1387,6 @@
                 "teacher_abbrev": "JO",
                 "room": "1A - kmenová třídy 1.A (přízemí)",
                 "room_abbrev": "1A",
-                "day": "7.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": ""
-            },
-            {
-                "week": "Next",
-                "class_name": "1.A",
-                "subject": "Matematika",
-                "subject_abbrev": "M",
-                "teacher_abbrev": "JO",
-                "room": "1A - kmenová třídy 1.A (přízemí)",
-                "room_abbrev": "1A",
-                "day": "8.12.2026 (úterý)",
-                "time": "8 (14:00 - 14:45)",
-                "group": "1-sk - 1.skupina"
-            },
-            {
-                "week": "Next",
-                "class_name": "1.A",
-                "subject": "Matematika",
-                "subject_abbrev": "M",
-                "teacher_abbrev": "JO",
-                "room": "1A - kmenová třídy 1.A (přízemí)",
-                "room_abbrev": "1A",
-                "day": "8.12.2026 (úterý)",
-                "time": "9 (14:45 - 15:30)",
-                "group": "2-sk - 2.skupina"
-            },
-            {
-                "week": "Next",
-                "class_name": "1.A",
-                "subject": "Matematika",
-                "subject_abbrev": "M",
-                "teacher_abbrev": "JO",
-                "room": "1A - kmenová třídy 1.A (přízemí)",
-                "room_abbrev": "1A",
                 "day": "10.12.2026 (čtvrtek)",
                 "time": "1 (7:45 - 8:30)",
                 "group": ""
@@ -1469,18 +1445,6 @@
                 "subject": "Fyzika",
                 "subject_abbrev": "F",
                 "teacher_abbrev": "JO",
-                "room": "2A - kmenová třídy 2.A (1.patro)",
-                "room_abbrev": "2A",
-                "day": "8.12.2026 (úterý)",
-                "time": "2 (8:35 - 9:20)",
-                "group": ""
-            },
-            {
-                "week": "Next",
-                "class_name": "2.A",
-                "subject": "Fyzika",
-                "subject_abbrev": "F",
-                "teacher_abbrev": "JO",
                 "room": "ufy - kmenová třídy 6.C (přízemí)",
                 "room_abbrev": "ufy",
                 "day": "9.12.2026 (středa)",
@@ -1496,18 +1460,6 @@
                 "room": "2A - kmenová třídy 2.A (1.patro)",
                 "room_abbrev": "2A",
                 "day": "11.12.2026 (pátek)",
-                "time": "1 (7:45 - 8:30)",
-                "group": ""
-            },
-            {
-                "week": "Next",
-                "class_name": "2.B",
-                "subject": "Fyzika",
-                "subject_abbrev": "F",
-                "teacher_abbrev": "JO",
-                "room": "2B - kmenová třídy 2.B (2.patro)",
-                "room_abbrev": "2B",
-                "day": "8.12.2026 (úterý)",
                 "time": "1 (7:45 - 8:30)",
                 "group": ""
             },
@@ -1541,45 +1493,9 @@
                 "subject": "Fyzika",
                 "subject_abbrev": "F",
                 "teacher_abbrev": "JO",
-                "room": "ufy - kmenová třídy 6.C (přízemí)",
-                "room_abbrev": "ufy",
-                "day": "8.12.2026 (úterý)",
-                "time": "4 (10:35 - 11:20)",
-                "group": "2-sk - 2.skupina"
-            },
-            {
-                "week": "Next",
-                "class_name": "2.C",
-                "subject": "Fyzika",
-                "subject_abbrev": "F",
-                "teacher_abbrev": "JO",
-                "room": "ufy - kmenová třídy 6.C (přízemí)",
-                "room_abbrev": "ufy",
-                "day": "8.12.2026 (úterý)",
-                "time": "3 (9:30 - 10:15)",
-                "group": "1-sk - 1.skupina"
-            },
-            {
-                "week": "Next",
-                "class_name": "2.C",
-                "subject": "Fyzika",
-                "subject_abbrev": "F",
-                "teacher_abbrev": "JO",
                 "room": "2C - kmenová třídy 2.C (1.patro)",
                 "room_abbrev": "2C",
                 "day": "10.12.2026 (čtvrtek)",
-                "time": "3 (9:30 - 10:15)",
-                "group": ""
-            },
-            {
-                "week": "Next",
-                "class_name": "6.C",
-                "subject": "Matematika",
-                "subject_abbrev": "M",
-                "teacher_abbrev": "JO",
-                "room": "1A - kmenová třídy 1.A (přízemí)",
-                "room_abbrev": "1A",
-                "day": "7.12.2026 (pondělí)",
                 "time": "3 (9:30 - 10:15)",
                 "group": ""
             },
@@ -2167,8 +2083,8 @@
                 "subject": "Český jazyk a literatura",
                 "subject_abbrev": "Čj",
                 "teacher_abbrev": "KA",
-                "room": "2C - kmenová třídy 2.C (1.patro)",
-                "room_abbrev": "2C",
+                "room": "3A - kmenová třídy 3.A (2.patro)",
+                "room_abbrev": "3A",
                 "day": "8.12.2026 (úterý)",
                 "time": "3 (9:30 - 10:15)",
                 "group": ""
@@ -5345,23 +5261,11 @@
                 "subject": "Fyzika",
                 "subject_abbrev": "F",
                 "teacher_abbrev": "ZI",
-                "room": "ufy - kmenová třídy 6.C (přízemí)",
-                "room_abbrev": "ufy",
+                "room": "1A - kmenová třídy 1.A (přízemí)",
+                "room_abbrev": "1A",
                 "day": "8.12.2026 (úterý)",
-                "time": "8 (14:00 - 14:45)",
-                "group": "2-sk - 2.skupina"
-            },
-            {
-                "week": "Next",
-                "class_name": "1.A",
-                "subject": "Fyzika",
-                "subject_abbrev": "F",
-                "teacher_abbrev": "ZI",
-                "room": "ufy - kmenová třídy 6.C (přízemí)",
-                "room_abbrev": "ufy",
-                "day": "8.12.2026 (úterý)",
-                "time": "9 (14:45 - 15:30)",
-                "group": "1-sk - 1.skupina"
+                "time": "7 (13:10 - 13:55)",
+                "group": ""
             },
             {
                 "week": "Next",
@@ -5456,7 +5360,7 @@
                 "room": "2A - kmenová třídy 2.A (1.patro)",
                 "room_abbrev": "2A",
                 "day": "8.12.2026 (úterý)",
-                "time": "1 (7:45 - 8:30)",
+                "time": "2 (8:35 - 9:20)",
                 "group": ""
             },
             {
@@ -7659,6 +7563,18 @@
                 "teacher_abbrev": "MV",
                 "room": "2C - kmenová třídy 2.C (1.patro)",
                 "room_abbrev": "2C",
+                "day": "8.12.2026 (úterý)",
+                "time": "3 (9:30 - 10:15)",
+                "group": ""
+            },
+            {
+                "week": "Next",
+                "class_name": "2.C",
+                "subject": "Český jazyk a literatura",
+                "subject_abbrev": "Čj",
+                "teacher_abbrev": "MV",
+                "room": "2C - kmenová třídy 2.C (1.patro)",
+                "room_abbrev": "2C",
                 "day": "9.12.2026 (středa)",
                 "time": "2 (8:35 - 9:20)",
                 "group": ""
@@ -8187,10 +8103,10 @@
                 "subject": "Německý jazyk",
                 "subject_abbrev": "Nj",
                 "teacher_abbrev": "KB",
-                "room": "J1 - jazyková Nj (přízemí)",
-                "room_abbrev": "J1",
+                "room": "2A - kmenová třídy 2.A (1.patro)",
+                "room_abbrev": "2A",
                 "day": "8.12.2026 (úterý)",
-                "time": "8 (14:00 - 14:45)",
+                "time": "1 (7:45 - 8:30)",
                 "group": "N - němčináři"
             },
             {
@@ -10708,6 +10624,18 @@
                 "room": "ufy - kmenová třídy 6.C (přízemí)",
                 "room_abbrev": "ufy",
                 "day": "4.12.2026 (pátek)",
+                "time": "1 (7:45 - 8:30)",
+                "group": ""
+            },
+            {
+                "week": "Next",
+                "class_name": "1.A",
+                "subject": "Matematika",
+                "subject_abbrev": "M",
+                "teacher_abbrev": "VA",
+                "room": "1A - kmenová třídy 1.A (přízemí)",
+                "room_abbrev": "1A",
+                "day": "7.12.2026 (pondělí)",
                 "time": "1 (7:45 - 8:30)",
                 "group": ""
             },
@@ -14607,10 +14535,10 @@
                 "subject": "Francouzský jazyk",
                 "subject_abbrev": "Fj",
                 "teacher_abbrev": "FN",
-                "room": "J2 - jazyková Fj (1.patro)",
-                "room_abbrev": "J2",
+                "room": "2B - kmenová třídy 2.B (2.patro)",
+                "room_abbrev": "2B",
                 "day": "8.12.2026 (úterý)",
-                "time": "8 (14:00 - 14:45)",
+                "time": "1 (7:45 - 8:30)",
                 "group": "F - francouštináři"
             },
             {
@@ -16434,6 +16362,18 @@
             {
                 "week": "Next",
                 "class_name": "2.C",
+                "subject": "Chemie",
+                "subject_abbrev": "Ch",
+                "teacher_abbrev": "HO",
+                "room": "3A - kmenová třídy 3.A (2.patro)",
+                "room_abbrev": "3A",
+                "day": "8.12.2026 (úterý)",
+                "time": "4 (10:35 - 11:20)",
+                "group": ""
+            },
+            {
+                "week": "Next",
+                "class_name": "2.C",
                 "subject": "Biologie",
                 "subject_abbrev": "Bi",
                 "teacher_abbrev": "HO",
@@ -16442,30 +16382,6 @@
                 "day": "8.12.2026 (úterý)",
                 "time": "6 (12:20 - 13:05)",
                 "group": ""
-            },
-            {
-                "week": "Next",
-                "class_name": "2.C",
-                "subject": "Chemie",
-                "subject_abbrev": "Ch",
-                "teacher_abbrev": "HO",
-                "room": "lab - laboratoř Bi-Ch (2.patro)",
-                "room_abbrev": "lab",
-                "day": "8.12.2026 (úterý)",
-                "time": "4 (10:35 - 11:20)",
-                "group": "1-sk - 1.skupina"
-            },
-            {
-                "week": "Next",
-                "class_name": "2.C",
-                "subject": "Chemie",
-                "subject_abbrev": "Ch",
-                "teacher_abbrev": "HO",
-                "room": "lab - laboratoř Bi-Ch (2.patro)",
-                "room_abbrev": "lab",
-                "day": "8.12.2026 (úterý)",
-                "time": "3 (9:30 - 10:15)",
-                "group": "2-sk - 2.skupina"
             },
             {
                 "week": "Next",
@@ -22235,6 +22151,18 @@
                 "room_abbrev": "uD-Z",
                 "day": "7.12.2026 (pondělí)",
                 "time": "4 (10:35 - 11:20)",
+                "group": ""
+            },
+            {
+                "week": "Next",
+                "class_name": "6.C",
+                "subject": "Dějepis",
+                "subject_abbrev": "D",
+                "teacher_abbrev": "SK",
+                "room": "1A - kmenová třídy 1.A (přízemí)",
+                "room_abbrev": "1A",
+                "day": "7.12.2026 (pondělí)",
+                "time": "3 (9:30 - 10:15)",
                 "group": ""
             },
             {
