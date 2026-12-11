@@ -187,11 +187,33 @@ async def scrape_bakalari():
                             try {
                                 const detail = JSON.parse(detailStr);
                                 
-                                const subjAbbrevNode = cell.querySelector('.middle div');
-                                detail.subject_abbrev = subjAbbrevNode ? subjAbbrevNode.innerText.trim() : "";
-                                
                                 const teacherAbbrevNode = cell.querySelector('.teacher-name');
-                                detail.teacher_abbrev = teacherAbbrevNode ? teacherAbbrevNode.innerText.trim() : "";
+                                const teacherAbbrev = teacherAbbrevNode ? teacherAbbrevNode.innerText.trim() : "";
+                                detail.teacher_abbrev = teacherAbbrev;
+                                
+                                let subjectAbbrev = "";
+                                const subjAbbrevNode = cell.querySelector('.middle div');
+                                if (subjAbbrevNode) {
+                                    // Naklonujeme uzel a odstraníme z něj element učitele
+                                    const clone = subjAbbrevNode.cloneNode(true);
+                                    clone.querySelectorAll('.teacher-name').forEach(el => el.remove());
+                                    
+                                    const lines = clone.innerText
+                                        .split(/\\r?\\n/)
+                                        .map(s => s.trim())
+                                        .filter(s => s.length > 0);
+                                    
+                                    // Pojistka: kdyby zkratka učitele zůstala mimo .teacher-name na konci
+                                    if (lines.length > 1 && teacherAbbrev && lines[lines.length - 1] === teacherAbbrev) {
+                                        lines.pop();
+                                    }
+                                    
+                                    // Z ["D"] vezme "D", z ["N", "D"] vezme "D"
+                                    if (lines.length > 0) {
+                                        subjectAbbrev = lines[lines.length - 1];
+                                    }
+                                }
+                                detail.subject_abbrev = subjectAbbrev;
                                 
                                 results.push(detail);
                             } catch (e) {}
