@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-13T05:57:14Z",
+    "last_updated": "2026-12-13T19:58:52Z",
     "days_off": {
         "Actual": {},
         "Next": {}
@@ -17718,8 +17718,8 @@
                 "subject": "Dějepis",
                 "subject_abbrev": "D",
                 "teacher_abbrev": "BM",
-                "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
-                "room_abbrev": "uD-Z",
+                "room": "1C - kmenová třídy 1.C (1.patro)",
+                "room_abbrev": "1C",
                 "day": "14.12.2026 (pondělí)",
                 "time": "1 (7:45 - 8:30)",
                 "group": ""
@@ -20707,8 +20707,8 @@
             {
                 "week": "Next",
                 "class_name": "3.A",
-                "subject": "Dějepis",
-                "subject_abbrev": "D",
+                "subject": "Chemie",
+                "subject_abbrev": "Ch",
                 "teacher_abbrev": "SK",
                 "room": "3A - kmenová třídy 3.A (2.patro)",
                 "room_abbrev": "3A",
@@ -20736,30 +20736,6 @@
                 "teacher_abbrev": "SK",
                 "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
                 "room_abbrev": "uD-Z",
-                "day": "15.12.2026 (úterý)",
-                "time": "8:30 - 9:15",
-                "group": "SDě1 - Seminář z dějepisu 1.sk."
-            },
-            {
-                "week": "Next",
-                "class_name": "4.A",
-                "subject": "Seminář z dějepisu",
-                "subject_abbrev": "Ds",
-                "teacher_abbrev": "SK",
-                "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
-                "room_abbrev": "uD-Z",
-                "day": "15.12.2026 (úterý)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "SDě1 - Seminář z dějepisu 1.sk."
-            },
-            {
-                "week": "Next",
-                "class_name": "4.A",
-                "subject": "Seminář z dějepisu",
-                "subject_abbrev": "Ds",
-                "teacher_abbrev": "SK",
-                "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
-                "room_abbrev": "uD-Z",
                 "day": "18.12.2026 (pátek)",
                 "time": "1 (7:45 - 8:30)",
                 "group": "SDě2 - Seminář z dějepisu 2.sk."
@@ -20779,42 +20755,6 @@
             {
                 "week": "Next",
                 "class_name": "4.B",
-                "subject": "Dějepis",
-                "subject_abbrev": "D",
-                "teacher_abbrev": "SK",
-                "room": "3C - kmenová třídy 3.C (2.patro)",
-                "room_abbrev": "3C",
-                "day": "14.12.2026 (pondělí)",
-                "time": "5 (11:30 - 12:15)",
-                "group": ""
-            },
-            {
-                "week": "Next",
-                "class_name": "4.B",
-                "subject": "Seminář z dějepisu",
-                "subject_abbrev": "Ds",
-                "teacher_abbrev": "SK",
-                "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
-                "room_abbrev": "uD-Z",
-                "day": "15.12.2026 (úterý)",
-                "time": "8:30 - 9:15",
-                "group": "SDě1 - Seminář z dějepisu 1.sk."
-            },
-            {
-                "week": "Next",
-                "class_name": "4.B",
-                "subject": "Seminář z dějepisu",
-                "subject_abbrev": "Ds",
-                "teacher_abbrev": "SK",
-                "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
-                "room_abbrev": "uD-Z",
-                "day": "15.12.2026 (úterý)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "SDě1 - Seminář z dějepisu 1.sk."
-            },
-            {
-                "week": "Next",
-                "class_name": "4.B",
                 "subject": "Seminář z dějepisu",
                 "subject_abbrev": "Ds",
                 "teacher_abbrev": "SK",
@@ -20835,18 +20775,6 @@
                 "day": "18.12.2026 (pátek)",
                 "time": "8:30 - 9:15",
                 "group": "SDě2 - Seminář z dějepisu 2.sk."
-            },
-            {
-                "week": "Next",
-                "class_name": "5.C",
-                "subject": "Dějepis",
-                "subject_abbrev": "D",
-                "teacher_abbrev": "SK",
-                "room": "4C - kmenová třídy 4.C (2.patro)",
-                "room_abbrev": "4C",
-                "day": "15.12.2026 (úterý)",
-                "time": "5 (11:30 - 12:15)",
-                "group": ""
             },
             {
                 "week": "Next",
@@ -20863,38 +20791,14 @@
             {
                 "week": "Next",
                 "class_name": "6.C",
-                "subject": "Dějepis",
-                "subject_abbrev": "D",
+                "subject": "Matematika",
+                "subject_abbrev": "M",
                 "teacher_abbrev": "SK",
                 "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
                 "room_abbrev": "uD-Z",
                 "day": "14.12.2026 (pondělí)",
                 "time": "4 (10:35 - 11:20)",
                 "group": ""
-            },
-            {
-                "week": "Next",
-                "class_name": "6.C",
-                "subject": "Seminář z dějepisu",
-                "subject_abbrev": "Ds",
-                "teacher_abbrev": "SK",
-                "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
-                "room_abbrev": "uD-Z",
-                "day": "15.12.2026 (úterý)",
-                "time": "8:30 - 9:15",
-                "group": "SDě1 - Seminář z dějepisu 1.sk."
-            },
-            {
-                "week": "Next",
-                "class_name": "6.C",
-                "subject": "Seminář z dějepisu",
-                "subject_abbrev": "Ds",
-                "teacher_abbrev": "SK",
-                "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
-                "room_abbrev": "uD-Z",
-                "day": "15.12.2026 (úterý)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "SDě1 - Seminář z dějepisu 1.sk."
             },
             {
                 "week": "Next",
