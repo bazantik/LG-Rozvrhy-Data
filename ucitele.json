@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-14T05:40:03Z",
+    "last_updated": "2026-12-14T22:45:48Z",
     "days_off": {
         "Actual": {},
         "Next": {
@@ -561,7 +561,7 @@
                 "room_abbrev": "ufy",
                 "day": "16.12.2026 (středa)",
                 "time": "4 (10:35 - 11:20)",
-                "group": "1-sk - 1.skupina"
+                "group": "2-sk - 2.skupina"
             },
             {
                 "week": "Actual",
@@ -3662,6 +3662,18 @@
                 "group": "Dív - dívky"
             },
             {
+                "week": "Actual",
+                "class_name": "5.C",
+                "subject": "Anglický jazyk",
+                "subject_abbrev": "Aj",
+                "teacher_abbrev": "KŽ",
+                "room": "2A - kmenová třídy 2.A (1.patro)",
+                "room_abbrev": "2A",
+                "day": "16.12.2026 (středa)",
+                "time": "1 (7:45 - 8:30)",
+                "group": "2-sk - 2.skupina"
+            },
+            {
                 "week": "Next",
                 "class_name": "1.A",
                 "subject": "Tělesná výchova",
@@ -4999,6 +5011,18 @@
                 "room_abbrev": "J3",
                 "day": "15.12.2026 (úterý)",
                 "time": "2 (8:35 - 9:20)",
+                "group": "1-sk - 1.skupina"
+            },
+            {
+                "week": "Actual",
+                "class_name": "5.C",
+                "subject": "Anglický jazyk",
+                "subject_abbrev": "Aj",
+                "teacher_abbrev": "HL",
+                "room": "2A - kmenová třídy 2.A (1.patro)",
+                "room_abbrev": "2A",
+                "day": "16.12.2026 (středa)",
+                "time": "1 (7:45 - 8:30)",
                 "group": "1-sk - 1.skupina"
             },
             {
@@ -10787,11 +10811,11 @@
                 "subject": "Chemie",
                 "subject_abbrev": "Ch",
                 "teacher_abbrev": "HO",
-                "room": "2B - kmenová třídy 2.B (2.patro)",
-                "room_abbrev": "2B",
+                "room": "lab - laboratoř Bi-Ch (2.patro)",
+                "room_abbrev": "lab",
                 "day": "16.12.2026 (středa)",
-                "time": "6 (12:20 - 13:05)",
-                "group": ""
+                "time": "4 (10:35 - 11:20)",
+                "group": "1-sk - 1.skupina"
             },
             {
                 "week": "Actual",
@@ -10799,11 +10823,11 @@
                 "subject": "Chemie",
                 "subject_abbrev": "Ch",
                 "teacher_abbrev": "HO",
-                "room": "lab - laboratoř Bi-Ch (2.patro)",
-                "room_abbrev": "lab",
+                "room": "2B - kmenová třídy 2.B (2.patro)",
+                "room_abbrev": "2B",
                 "day": "16.12.2026 (středa)",
-                "time": "4 (10:35 - 11:20)",
-                "group": "2-sk - 2.skupina"
+                "time": "6 (12:20 - 13:05)",
+                "group": ""
             },
             {
                 "week": "Actual",
@@ -11242,30 +11266,6 @@
             {
                 "week": "Actual",
                 "class_name": "4.A",
-                "subject": "Matematická analýza",
-                "subject_abbrev": "Man",
-                "teacher_abbrev": "HD",
-                "room": "3C - kmenová třídy 3.C (2.patro)",
-                "room_abbrev": "3C",
-                "day": "15.12.2026 (úterý)",
-                "time": "8:30 - 9:15",
-                "group": "MAn1 - Matematická analýza 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "4.A",
-                "subject": "Matematická analýza",
-                "subject_abbrev": "Man",
-                "teacher_abbrev": "HD",
-                "room": "3C - kmenová třídy 3.C (2.patro)",
-                "room_abbrev": "3C",
-                "day": "15.12.2026 (úterý)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "MAn1 - Matematická analýza 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "4.A",
                 "subject": "Seminář z fyziky",
                 "subject_abbrev": "Fs",
                 "teacher_abbrev": "HD",
@@ -11310,30 +11310,6 @@
                 "day": "14.12.2026 (pondělí)",
                 "time": "13:05 - 13:50",
                 "group": "SFy1 - Seminář z fyziky 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "4.B",
-                "subject": "Matematická analýza",
-                "subject_abbrev": "Man",
-                "teacher_abbrev": "HD",
-                "room": "3C - kmenová třídy 3.C (2.patro)",
-                "room_abbrev": "3C",
-                "day": "15.12.2026 (úterý)",
-                "time": "8:30 - 9:15",
-                "group": "MAn1 - Matematická analýza 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "4.B",
-                "subject": "Matematická analýza",
-                "subject_abbrev": "Man",
-                "teacher_abbrev": "HD",
-                "room": "3C - kmenová třídy 3.C (2.patro)",
-                "room_abbrev": "3C",
-                "day": "15.12.2026 (úterý)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "MAn1 - Matematická analýza 1.sk."
             },
             {
                 "week": "Actual",
@@ -11406,30 +11382,6 @@
                 "day": "14.12.2026 (pondělí)",
                 "time": "13:05 - 13:50",
                 "group": "SFy1 - Seminář z fyziky 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "6.C",
-                "subject": "Matematická analýza",
-                "subject_abbrev": "Man",
-                "teacher_abbrev": "HD",
-                "room": "3C - kmenová třídy 3.C (2.patro)",
-                "room_abbrev": "3C",
-                "day": "15.12.2026 (úterý)",
-                "time": "8:30 - 9:15",
-                "group": "MAn1 - Matematická analýza 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "6.C",
-                "subject": "Matematická analýza",
-                "subject_abbrev": "Man",
-                "teacher_abbrev": "HD",
-                "room": "3C - kmenová třídy 3.C (2.patro)",
-                "room_abbrev": "3C",
-                "day": "15.12.2026 (úterý)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "MAn1 - Matematická analýza 1.sk."
             },
             {
                 "week": "Actual",
@@ -13086,8 +13038,8 @@
             {
                 "week": "Actual",
                 "class_name": "3.B",
-                "subject": "Fyzika",
-                "subject_abbrev": "F",
+                "subject": "Český jazyk a literatura",
+                "subject_abbrev": "Čj",
                 "teacher_abbrev": "ZH",
                 "room": "3B - kmenová třídy 3.B (2.patro)",
                 "room_abbrev": "3B",
