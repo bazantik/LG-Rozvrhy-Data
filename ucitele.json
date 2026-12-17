@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-17T11:43:14Z",
+    "last_updated": "2026-12-17T17:57:13Z",
     "days_off": {
         "Actual": {},
         "Next": {
@@ -3495,30 +3495,6 @@
             },
             {
                 "week": "Actual",
-                "class_name": "1.A",
-                "subject": "Hudební výchova",
-                "subject_abbrev": "Hv",
-                "teacher_abbrev": "LI",
-                "room": "uHv - hudební výchova (2.patro)",
-                "room_abbrev": "uHv",
-                "day": "18.12.2026 (pátek)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "Hud - hudebníci"
-            },
-            {
-                "week": "Actual",
-                "class_name": "1.A",
-                "subject": "Hudební výchova",
-                "subject_abbrev": "Hv",
-                "teacher_abbrev": "LI",
-                "room": "uHv - hudební výchova (2.patro)",
-                "room_abbrev": "uHv",
-                "day": "18.12.2026 (pátek)",
-                "time": "2 (8:35 - 9:20)",
-                "group": "Hud - hudebníci"
-            },
-            {
-                "week": "Actual",
                 "class_name": "1.B",
                 "subject": "Chemie",
                 "subject_abbrev": "Ch",
@@ -3528,42 +3504,6 @@
                 "day": "14.12.2026 (pondělí)",
                 "time": "6 (12:20 - 13:05)",
                 "group": ""
-            },
-            {
-                "week": "Actual",
-                "class_name": "1.S",
-                "subject": "Hudební výchova",
-                "subject_abbrev": "Hv",
-                "teacher_abbrev": "LI",
-                "room": "uHv - hudební výchova (2.patro)",
-                "room_abbrev": "uHv",
-                "day": "18.12.2026 (pátek)",
-                "time": "6 (12:20 - 13:05)",
-                "group": ""
-            },
-            {
-                "week": "Actual",
-                "class_name": "1.S",
-                "subject": "Hudební výchova",
-                "subject_abbrev": "Hv",
-                "teacher_abbrev": "LI",
-                "room": "uHv - hudební výchova (2.patro)",
-                "room_abbrev": "uHv",
-                "day": "18.12.2026 (pátek)",
-                "time": "13:05 - 13:50",
-                "group": ""
-            },
-            {
-                "week": "Actual",
-                "class_name": "2.A",
-                "subject": "Hudební výchova",
-                "subject_abbrev": "Hv",
-                "teacher_abbrev": "LI",
-                "room": "uHv - hudební výchova (2.patro)",
-                "room_abbrev": "uHv",
-                "day": "18.12.2026 (pátek)",
-                "time": "5 (11:30 - 12:15)",
-                "group": "Hud - hudebníci"
             },
             {
                 "week": "Actual",
