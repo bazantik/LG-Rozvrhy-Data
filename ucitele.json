@@ -1,5 +1,72 @@
 {
-    "last_updated": "2026-12-21T13:02:57Z",
+    "last_updated": "2026-12-21T13:11:59Z",
+    "classes": [
+        "1.A",
+        "1.B",
+        "1.C",
+        "1.S",
+        "2.A",
+        "2.B",
+        "2.C",
+        "3.A",
+        "3.B",
+        "3.C",
+        "4.A",
+        "4.B",
+        "4.C",
+        "5.C",
+        "6.C"
+    ],
+    "rooms": [
+        "1A",
+        "1B",
+        "1C",
+        "1S",
+        "2A",
+        "2B",
+        "2C",
+        "3A",
+        "3B",
+        "3C",
+        "4C",
+        "aul",
+        "baz1",
+        "baz2",
+        "hal1",
+        "hal2",
+        "hal3",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "lab",
+        "sál",
+        "tv",
+        "uB-C",
+        "uD-Z",
+        "ufy",
+        "uHv",
+        "uVv",
+        "uč",
+        "vt1",
+        "vt2"
+    ],
+    "week_dates": {
+        "Actual": {
+            "0": "21.12.",
+            "1": "22.12.",
+            "2": "23.12.",
+            "3": "24.12.",
+            "4": "25.12."
+        },
+        "Next": {
+            "0": "28.12.",
+            "1": "29.12.",
+            "2": "30.12.",
+            "3": "31.12.",
+            "4": "1.1."
+        }
+    },
     "days_off": {
         "Actual": {
             "2": "Vánoční prázdniny",
@@ -320,88 +387,7 @@
         "Next": {}
     },
     "teachers": {
-        "Mgr. Nela Jandurová": [
-            {
-                "week": "Actual",
-                "class_name": "1.A",
-                "subject": "Základy společenských věd",
-                "subject_abbrev": "Zsv",
-                "teacher_abbrev": "JN",
-                "room": "1A - kmenová třídy 1.A (přízemí)",
-                "room_abbrev": "1A",
-                "day": "21.12.2026 (pondělí)",
-                "time": "2 (8:35 - 9:20)",
-                "group": ""
-            },
-            {
-                "week": "Actual",
-                "class_name": "1.S",
-                "subject": "Český jazyk a literatura",
-                "subject_abbrev": "Čj",
-                "teacher_abbrev": "JN",
-                "room": "1S - kmenová třídy 1.S (1.patro)",
-                "room_abbrev": "1S",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": ""
-            }
-        ],
-        "Mgr. Hana Jodasová": [
-            {
-                "week": "Actual",
-                "class_name": "1.A",
-                "subject": "Matematika",
-                "subject_abbrev": "M",
-                "teacher_abbrev": "JO",
-                "room": "1A - kmenová třídy 1.A (přízemí)",
-                "room_abbrev": "1A",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": ""
-            }
-        ],
-        "Mgr. Karolína Konopásková": [
-            {
-                "week": "Actual",
-                "class_name": "1.B",
-                "subject": "Český jazyk a literatura",
-                "subject_abbrev": "Čj",
-                "teacher_abbrev": "KN",
-                "room": "1B - kmenová třídy 1.B (přízemí)",
-                "room_abbrev": "1B",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": ""
-            }
-        ],
-        "Mgr. Alena Vacková": [
-            {
-                "week": "Actual",
-                "class_name": "1.B",
-                "subject": "Matematika",
-                "subject_abbrev": "M",
-                "teacher_abbrev": "VA",
-                "room": "1B - kmenová třídy 1.B (přízemí)",
-                "room_abbrev": "1B",
-                "day": "21.12.2026 (pondělí)",
-                "time": "2 (8:35 - 9:20)",
-                "group": ""
-            }
-        ],
-        "Mgr. Tereza Králová": [
-            {
-                "week": "Actual",
-                "class_name": "1.S",
-                "subject": "Matematika",
-                "subject_abbrev": "M",
-                "teacher_abbrev": "KR",
-                "room": "1S - kmenová třídy 1.S (1.patro)",
-                "room_abbrev": "1S",
-                "day": "21.12.2026 (pondělí)",
-                "time": "2 (8:35 - 9:20)",
-                "group": ""
-            }
-        ],
+        "Dagmar Gottliebová": [],
         "Ing. Adam Zikmund": [
             {
                 "week": "Actual",
@@ -428,20 +414,168 @@
                 "group": ""
             }
         ],
-        "PhDr. Eva Máchová": [
+        "Mgr. Barbora Elmali": [],
+        "Mgr. Bohumil Plíšek": [],
+        "Mgr. Dana Hlavová": [
             {
                 "week": "Actual",
-                "class_name": "2.A",
-                "subject": "Francouzský jazyk",
-                "subject_abbrev": "Fj",
-                "teacher_abbrev": "MV",
-                "room": "J3 - jazyková Aj (3.patro)",
-                "room_abbrev": "J3",
+                "class_name": "4.A",
+                "subject": "Anglický jazyk",
+                "subject_abbrev": "Aj",
+                "teacher_abbrev": "HL",
+                "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
+                "room_abbrev": "uD-Z",
                 "day": "21.12.2026 (pondělí)",
                 "time": "2 (8:35 - 9:20)",
-                "group": "F - francouštináři"
+                "group": ""
             }
         ],
+        "Mgr. Hana Jodasová": [
+            {
+                "week": "Actual",
+                "class_name": "1.A",
+                "subject": "Matematika",
+                "subject_abbrev": "M",
+                "teacher_abbrev": "JO",
+                "room": "1A - kmenová třídy 1.A (přízemí)",
+                "room_abbrev": "1A",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
+                "group": ""
+            }
+        ],
+        "Mgr. Jacob Mílek": [
+            {
+                "week": "Actual",
+                "class_name": "4.A",
+                "subject": "Matematika",
+                "subject_abbrev": "M",
+                "teacher_abbrev": "MJ",
+                "room": "3B - kmenová třídy 3.B (2.patro)",
+                "room_abbrev": "3B",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
+                "group": ""
+            }
+        ],
+        "Mgr. Jana Tumová": [
+            {
+                "week": "Actual",
+                "class_name": "3.A",
+                "subject": "Seminář z biologie",
+                "subject_abbrev": "Bis",
+                "teacher_abbrev": "TU",
+                "room": "uB-C - kmenová třídy 5.C (2.patro)",
+                "room_abbrev": "uB-C",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
+                "group": "SBi1 - Seminář z biologie 1.sk."
+            },
+            {
+                "week": "Actual",
+                "class_name": "3.A",
+                "subject": "Seminář z biologie",
+                "subject_abbrev": "Bis",
+                "teacher_abbrev": "TU",
+                "room": "uB-C - kmenová třídy 5.C (2.patro)",
+                "room_abbrev": "uB-C",
+                "day": "21.12.2026 (pondělí)",
+                "time": "8:30 - 9:15",
+                "group": "SBi1 - Seminář z biologie 1.sk."
+            },
+            {
+                "week": "Actual",
+                "class_name": "3.B",
+                "subject": "Seminář z biologie",
+                "subject_abbrev": "Bis",
+                "teacher_abbrev": "TU",
+                "room": "uB-C - kmenová třídy 5.C (2.patro)",
+                "room_abbrev": "uB-C",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
+                "group": "SBi1 - Seminář z biologie 1.sk."
+            },
+            {
+                "week": "Actual",
+                "class_name": "3.B",
+                "subject": "Seminář z biologie",
+                "subject_abbrev": "Bis",
+                "teacher_abbrev": "TU",
+                "room": "uB-C - kmenová třídy 5.C (2.patro)",
+                "room_abbrev": "uB-C",
+                "day": "21.12.2026 (pondělí)",
+                "time": "8:30 - 9:15",
+                "group": "SBi1 - Seminář z biologie 1.sk."
+            }
+        ],
+        "Mgr. Jaroslava Kasková": [
+            {
+                "week": "Actual",
+                "class_name": "6.C",
+                "subject": "Český jazyk a literatura",
+                "subject_abbrev": "Čj",
+                "teacher_abbrev": "KA",
+                "room": "3A - kmenová třídy 3.A (2.patro)",
+                "room_abbrev": "3A",
+                "day": "21.12.2026 (pondělí)",
+                "time": "2 (8:35 - 9:20)",
+                "group": "A1 - angličtináři sk.1"
+            },
+            {
+                "week": "Actual",
+                "class_name": "6.C",
+                "subject": "Český jazyk a literatura",
+                "subject_abbrev": "Čj",
+                "teacher_abbrev": "KA",
+                "room": "3A - kmenová třídy 3.A (2.patro)",
+                "room_abbrev": "3A",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
+                "group": "A2 - angličtináři sk.2"
+            }
+        ],
+        "Mgr. Nela Jandurová": [
+            {
+                "week": "Actual",
+                "class_name": "1.A",
+                "subject": "Základy společenských věd",
+                "subject_abbrev": "Zsv",
+                "teacher_abbrev": "JN",
+                "room": "1A - kmenová třídy 1.A (přízemí)",
+                "room_abbrev": "1A",
+                "day": "21.12.2026 (pondělí)",
+                "time": "2 (8:35 - 9:20)",
+                "group": ""
+            },
+            {
+                "week": "Actual",
+                "class_name": "1.S",
+                "subject": "Český jazyk a literatura",
+                "subject_abbrev": "Čj",
+                "teacher_abbrev": "JN",
+                "room": "1S - kmenová třídy 1.S (1.patro)",
+                "room_abbrev": "1S",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
+                "group": ""
+            }
+        ],
+        "Mgr. Tereza Králová": [
+            {
+                "week": "Actual",
+                "class_name": "1.S",
+                "subject": "Matematika",
+                "subject_abbrev": "M",
+                "teacher_abbrev": "KR",
+                "room": "1S - kmenová třídy 1.S (1.patro)",
+                "room_abbrev": "1S",
+                "day": "21.12.2026 (pondělí)",
+                "time": "2 (8:35 - 9:20)",
+                "group": ""
+            }
+        ],
+        "Mgr. Václav Kužel": [],
+        "Mgr. Šárka Lisá": [],
         "Milan Kouba": [
             {
                 "week": "Actual",
@@ -456,31 +590,60 @@
                 "group": "N - němčináři"
             }
         ],
-        "RNDr. Jaroslav Šolc": [
+        "PhDr. Eva Máchová": [
             {
                 "week": "Actual",
-                "class_name": "2.B",
+                "class_name": "2.A",
+                "subject": "Francouzský jazyk",
+                "subject_abbrev": "Fj",
+                "teacher_abbrev": "MV",
+                "room": "J3 - jazyková Aj (3.patro)",
+                "room_abbrev": "J3",
+                "day": "21.12.2026 (pondělí)",
+                "time": "2 (8:35 - 9:20)",
+                "group": "F - francouštináři"
+            }
+        ],
+        "Ing. Vladimír Horčičko": [],
+        "Mgr. Alena Vacková": [
+            {
+                "week": "Actual",
+                "class_name": "1.B",
                 "subject": "Matematika",
                 "subject_abbrev": "M",
-                "teacher_abbrev": "ŠO",
-                "room": "2B - kmenová třídy 2.B (2.patro)",
-                "room_abbrev": "2B",
+                "teacher_abbrev": "VA",
+                "room": "1B - kmenová třídy 1.B (přízemí)",
+                "room_abbrev": "1B",
                 "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
+                "time": "2 (8:35 - 9:20)",
                 "group": ""
             }
         ],
-        "Mgr. Martin Bažant": [
+        "Mgr. Blanka Matějková": [
             {
                 "week": "Actual",
-                "class_name": "2.B",
-                "subject": "Dějepis",
-                "subject_abbrev": "D",
-                "teacher_abbrev": "BM",
-                "room": "2B - kmenová třídy 2.B (2.patro)",
-                "room_abbrev": "2B",
+                "class_name": "6.C",
+                "subject": "Anglický jazyk",
+                "subject_abbrev": "Aj",
+                "teacher_abbrev": "MA",
+                "room": "uVv - výtvarná výchova (1.patro)",
+                "room_abbrev": "uVv",
                 "day": "21.12.2026 (pondělí)",
                 "time": "2 (8:35 - 9:20)",
+                "group": "A2 - angličtináři sk.2"
+            }
+        ],
+        "Mgr. Karolína Konopásková": [
+            {
+                "week": "Actual",
+                "class_name": "1.B",
+                "subject": "Český jazyk a literatura",
+                "subject_abbrev": "Čj",
+                "teacher_abbrev": "KN",
+                "room": "1B - kmenová třídy 1.B (přízemí)",
+                "room_abbrev": "1B",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
                 "group": ""
             }
         ],
@@ -534,204 +697,7 @@
                 "group": "BiPr - Biologická praktika"
             }
         ],
-        "Mgr. Jana Tumová": [
-            {
-                "week": "Actual",
-                "class_name": "3.A",
-                "subject": "Seminář z biologie",
-                "subject_abbrev": "Bis",
-                "teacher_abbrev": "TU",
-                "room": "uB-C - kmenová třídy 5.C (2.patro)",
-                "room_abbrev": "uB-C",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "SBi1 - Seminář z biologie 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "3.A",
-                "subject": "Seminář z biologie",
-                "subject_abbrev": "Bis",
-                "teacher_abbrev": "TU",
-                "room": "uB-C - kmenová třídy 5.C (2.patro)",
-                "room_abbrev": "uB-C",
-                "day": "21.12.2026 (pondělí)",
-                "time": "8:30 - 9:15",
-                "group": "SBi1 - Seminář z biologie 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "3.B",
-                "subject": "Seminář z biologie",
-                "subject_abbrev": "Bis",
-                "teacher_abbrev": "TU",
-                "room": "uB-C - kmenová třídy 5.C (2.patro)",
-                "room_abbrev": "uB-C",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "SBi1 - Seminář z biologie 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "3.B",
-                "subject": "Seminář z biologie",
-                "subject_abbrev": "Bis",
-                "teacher_abbrev": "TU",
-                "room": "uB-C - kmenová třídy 5.C (2.patro)",
-                "room_abbrev": "uB-C",
-                "day": "21.12.2026 (pondělí)",
-                "time": "8:30 - 9:15",
-                "group": "SBi1 - Seminář z biologie 1.sk."
-            }
-        ],
-        "RNDr. Zdeněk Mádle": [
-            {
-                "week": "Actual",
-                "class_name": "3.A",
-                "subject": "Seminář z matematiky",
-                "subject_abbrev": "Ms",
-                "teacher_abbrev": "MD",
-                "room": "J4 - jazyková Aj (3.patro)",
-                "room_abbrev": "J4",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "SMa2 - Seminář z matematiky 2.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "3.A",
-                "subject": "Seminář z matematiky",
-                "subject_abbrev": "Ms",
-                "teacher_abbrev": "MD",
-                "room": "J4 - jazyková Aj (3.patro)",
-                "room_abbrev": "J4",
-                "day": "21.12.2026 (pondělí)",
-                "time": "8:30 - 9:15",
-                "group": "SMa2 - Seminář z matematiky 2.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "3.B",
-                "subject": "Seminář z matematiky",
-                "subject_abbrev": "Ms",
-                "teacher_abbrev": "MD",
-                "room": "J4 - jazyková Aj (3.patro)",
-                "room_abbrev": "J4",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "SMa2 - Seminář z matematiky 2.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "3.B",
-                "subject": "Seminář z matematiky",
-                "subject_abbrev": "Ms",
-                "teacher_abbrev": "MD",
-                "room": "J4 - jazyková Aj (3.patro)",
-                "room_abbrev": "J4",
-                "day": "21.12.2026 (pondělí)",
-                "time": "8:30 - 9:15",
-                "group": "SMa2 - Seminář z matematiky 2.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "5.C",
-                "subject": "Seminář z matematiky",
-                "subject_abbrev": "Ms",
-                "teacher_abbrev": "MD",
-                "room": "J4 - jazyková Aj (3.patro)",
-                "room_abbrev": "J4",
-                "day": "21.12.2026 (pondělí)",
-                "time": "8:30 - 9:15",
-                "group": "SMa2 - Seminář z matematiky 2.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "5.C",
-                "subject": "Seminář z matematiky",
-                "subject_abbrev": "Ms",
-                "teacher_abbrev": "MD",
-                "room": "J4 - jazyková Aj (3.patro)",
-                "room_abbrev": "J4",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "SMa2 - Seminář z matematiky 2.sk."
-            }
-        ],
-        "Mgr. Daniela Hylmarová": [
-            {
-                "week": "Actual",
-                "class_name": "3.A",
-                "subject": "Seminář z fyziky",
-                "subject_abbrev": "Fs",
-                "teacher_abbrev": "HD",
-                "room": "ufy - kmenová třídy 6.C (přízemí)",
-                "room_abbrev": "ufy",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "SFy1 - Seminář z fyziky 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "3.A",
-                "subject": "Seminář z fyziky",
-                "subject_abbrev": "Fs",
-                "teacher_abbrev": "HD",
-                "room": "ufy - kmenová třídy 6.C (přízemí)",
-                "room_abbrev": "ufy",
-                "day": "21.12.2026 (pondělí)",
-                "time": "8:30 - 9:15",
-                "group": "SFy1 - Seminář z fyziky 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "3.B",
-                "subject": "Seminář z fyziky",
-                "subject_abbrev": "Fs",
-                "teacher_abbrev": "HD",
-                "room": "ufy - kmenová třídy 6.C (přízemí)",
-                "room_abbrev": "ufy",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "SFy1 - Seminář z fyziky 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "3.B",
-                "subject": "Seminář z fyziky",
-                "subject_abbrev": "Fs",
-                "teacher_abbrev": "HD",
-                "room": "ufy - kmenová třídy 6.C (přízemí)",
-                "room_abbrev": "ufy",
-                "day": "21.12.2026 (pondělí)",
-                "time": "8:30 - 9:15",
-                "group": "SFy1 - Seminář z fyziky 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "5.C",
-                "subject": "Seminář z fyziky",
-                "subject_abbrev": "Fs",
-                "teacher_abbrev": "HD",
-                "room": "ufy - kmenová třídy 6.C (přízemí)",
-                "room_abbrev": "ufy",
-                "day": "21.12.2026 (pondělí)",
-                "time": "8:30 - 9:15",
-                "group": "SFy1 - Seminář z fyziky 1.sk."
-            },
-            {
-                "week": "Actual",
-                "class_name": "5.C",
-                "subject": "Seminář z fyziky",
-                "subject_abbrev": "Fs",
-                "teacher_abbrev": "HD",
-                "room": "ufy - kmenová třídy 6.C (přízemí)",
-                "room_abbrev": "ufy",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "SFy1 - Seminář z fyziky 1.sk."
-            }
-        ],
+        "Mgr. Markéta Vejvodová": [],
         "Mgr. Michal Vejvoda": [
             {
                 "week": "Actual",
@@ -806,45 +772,146 @@
                 "group": "SZe - Seminář ze zeměpisu"
             }
         ],
-        "Hana Hendrychová": [
+        "Ing. Lucie Benešová": [],
+        "Mgr. Jan Fink": [],
+        "Mgr. Lucie Doskočilová Svobodová": [],
+        "Mgr. Monika Horáková": [],
+        "Mgr. Veronika Košťáková": [],
+        "Mgr. Šárka Bartošová Viková": [
             {
                 "week": "Actual",
-                "class_name": "3.C",
-                "subject": "Český jazyk a literatura",
-                "subject_abbrev": "Čj",
-                "teacher_abbrev": "HE",
-                "room": "3C - kmenová třídy 3.C (2.patro)",
-                "room_abbrev": "3C",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": ""
-            }
-        ],
-        "Mgr. Jacob Mílek": [
-            {
-                "week": "Actual",
-                "class_name": "4.A",
-                "subject": "Matematika",
-                "subject_abbrev": "M",
-                "teacher_abbrev": "MJ",
-                "room": "3B - kmenová třídy 3.B (2.patro)",
-                "room_abbrev": "3B",
-                "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": ""
-            }
-        ],
-        "Mgr. Dana Hlavová": [
-            {
-                "week": "Actual",
-                "class_name": "4.A",
+                "class_name": "6.C",
                 "subject": "Anglický jazyk",
                 "subject_abbrev": "Aj",
-                "teacher_abbrev": "HL",
-                "room": "uD-Z - kmenová třídy 4.AB (přízemí)",
-                "room_abbrev": "uD-Z",
+                "teacher_abbrev": "BŠ",
+                "room": "J3 - jazyková Aj (3.patro)",
+                "room_abbrev": "J3",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
+                "group": "A1 - angličtináři sk.1"
+            }
+        ],
+        "Anet Jarolímová": [],
+        "Dagmar Mičková": [],
+        "Martin Forman": [],
+        "Mgr. Aleš Babák": [],
+        "Mgr. Daniela Hylmarová": [
+            {
+                "week": "Actual",
+                "class_name": "3.A",
+                "subject": "Seminář z fyziky",
+                "subject_abbrev": "Fs",
+                "teacher_abbrev": "HD",
+                "room": "ufy - kmenová třídy 6.C (přízemí)",
+                "room_abbrev": "ufy",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
+                "group": "SFy1 - Seminář z fyziky 1.sk."
+            },
+            {
+                "week": "Actual",
+                "class_name": "3.A",
+                "subject": "Seminář z fyziky",
+                "subject_abbrev": "Fs",
+                "teacher_abbrev": "HD",
+                "room": "ufy - kmenová třídy 6.C (přízemí)",
+                "room_abbrev": "ufy",
+                "day": "21.12.2026 (pondělí)",
+                "time": "8:30 - 9:15",
+                "group": "SFy1 - Seminář z fyziky 1.sk."
+            },
+            {
+                "week": "Actual",
+                "class_name": "3.B",
+                "subject": "Seminář z fyziky",
+                "subject_abbrev": "Fs",
+                "teacher_abbrev": "HD",
+                "room": "ufy - kmenová třídy 6.C (přízemí)",
+                "room_abbrev": "ufy",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
+                "group": "SFy1 - Seminář z fyziky 1.sk."
+            },
+            {
+                "week": "Actual",
+                "class_name": "3.B",
+                "subject": "Seminář z fyziky",
+                "subject_abbrev": "Fs",
+                "teacher_abbrev": "HD",
+                "room": "ufy - kmenová třídy 6.C (přízemí)",
+                "room_abbrev": "ufy",
+                "day": "21.12.2026 (pondělí)",
+                "time": "8:30 - 9:15",
+                "group": "SFy1 - Seminář z fyziky 1.sk."
+            },
+            {
+                "week": "Actual",
+                "class_name": "5.C",
+                "subject": "Seminář z fyziky",
+                "subject_abbrev": "Fs",
+                "teacher_abbrev": "HD",
+                "room": "ufy - kmenová třídy 6.C (přízemí)",
+                "room_abbrev": "ufy",
+                "day": "21.12.2026 (pondělí)",
+                "time": "8:30 - 9:15",
+                "group": "SFy1 - Seminář z fyziky 1.sk."
+            },
+            {
+                "week": "Actual",
+                "class_name": "5.C",
+                "subject": "Seminář z fyziky",
+                "subject_abbrev": "Fs",
+                "teacher_abbrev": "HD",
+                "room": "ufy - kmenová třídy 6.C (přízemí)",
+                "room_abbrev": "ufy",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
+                "group": "SFy1 - Seminář z fyziky 1.sk."
+            }
+        ],
+        "Mgr. Martin Bažant": [
+            {
+                "week": "Actual",
+                "class_name": "2.B",
+                "subject": "Dějepis",
+                "subject_abbrev": "D",
+                "teacher_abbrev": "BM",
+                "room": "2B - kmenová třídy 2.B (2.patro)",
+                "room_abbrev": "2B",
                 "day": "21.12.2026 (pondělí)",
                 "time": "2 (8:35 - 9:20)",
+                "group": ""
+            }
+        ],
+        "Mgr. Regina Horáková": [
+            {
+                "week": "Actual",
+                "class_name": "4.C",
+                "subject": "Chemie",
+                "subject_abbrev": "Ch",
+                "teacher_abbrev": "HO",
+                "room": "4C - kmenová třídy 4.C (2.patro)",
+                "room_abbrev": "4C",
+                "day": "21.12.2026 (pondělí)",
+                "time": "2 (8:35 - 9:20)",
+                "group": ""
+            }
+        ],
+        "Petr Babák": [],
+        "Tomáš Chlumský": [],
+        "Vít Gattnar": [],
+        "Šárka Chlumská": [],
+        "Mgr. Petr Špicar": [
+            {
+                "week": "Actual",
+                "class_name": "4.C",
+                "subject": "Zeměpis",
+                "subject_abbrev": "Z",
+                "teacher_abbrev": "ŠP",
+                "room": "4C - kmenová třídy 4.C (2.patro)",
+                "room_abbrev": "4C",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
                 "group": ""
             }
         ],
@@ -874,87 +941,112 @@
                 "group": ""
             }
         ],
-        "Mgr. Regina Horáková": [
+        "RNDr. Jaroslav Šolc": [
             {
                 "week": "Actual",
-                "class_name": "4.C",
-                "subject": "Chemie",
-                "subject_abbrev": "Ch",
-                "teacher_abbrev": "HO",
-                "room": "4C - kmenová třídy 4.C (2.patro)",
-                "room_abbrev": "4C",
-                "day": "21.12.2026 (pondělí)",
-                "time": "2 (8:35 - 9:20)",
-                "group": ""
-            }
-        ],
-        "Mgr. Petr Špicar": [
-            {
-                "week": "Actual",
-                "class_name": "4.C",
-                "subject": "Zeměpis",
-                "subject_abbrev": "Z",
-                "teacher_abbrev": "ŠP",
-                "room": "4C - kmenová třídy 4.C (2.patro)",
-                "room_abbrev": "4C",
+                "class_name": "2.B",
+                "subject": "Matematika",
+                "subject_abbrev": "M",
+                "teacher_abbrev": "ŠO",
+                "room": "2B - kmenová třídy 2.B (2.patro)",
+                "room_abbrev": "2B",
                 "day": "21.12.2026 (pondělí)",
                 "time": "1 (7:45 - 8:30)",
                 "group": ""
             }
         ],
-        "Mgr. Jaroslava Kasková": [
+        "Hana Hendrychová": [
             {
                 "week": "Actual",
-                "class_name": "6.C",
+                "class_name": "3.C",
                 "subject": "Český jazyk a literatura",
                 "subject_abbrev": "Čj",
-                "teacher_abbrev": "KA",
-                "room": "3A - kmenová třídy 3.A (2.patro)",
-                "room_abbrev": "3A",
+                "teacher_abbrev": "HE",
+                "room": "3C - kmenová třídy 3.C (2.patro)",
+                "room_abbrev": "3C",
                 "day": "21.12.2026 (pondělí)",
-                "time": "2 (8:35 - 9:20)",
-                "group": "A1 - angličtináři sk.1"
+                "time": "1 (7:45 - 8:30)",
+                "group": ""
+            }
+        ],
+        "Mgr. Martina Skřivánková": [],
+        "RNDr. Blanka Urbancová": [],
+        "RNDr. Zdeněk Mádle": [
+            {
+                "week": "Actual",
+                "class_name": "3.A",
+                "subject": "Seminář z matematiky",
+                "subject_abbrev": "Ms",
+                "teacher_abbrev": "MD",
+                "room": "J4 - jazyková Aj (3.patro)",
+                "room_abbrev": "J4",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
+                "group": "SMa2 - Seminář z matematiky 2.sk."
             },
             {
                 "week": "Actual",
-                "class_name": "6.C",
-                "subject": "Český jazyk a literatura",
-                "subject_abbrev": "Čj",
-                "teacher_abbrev": "KA",
-                "room": "3A - kmenová třídy 3.A (2.patro)",
-                "room_abbrev": "3A",
+                "class_name": "3.A",
+                "subject": "Seminář z matematiky",
+                "subject_abbrev": "Ms",
+                "teacher_abbrev": "MD",
+                "room": "J4 - jazyková Aj (3.patro)",
+                "room_abbrev": "J4",
                 "day": "21.12.2026 (pondělí)",
-                "time": "1 (7:45 - 8:30)",
-                "group": "A2 - angličtináři sk.2"
-            }
-        ],
-        "Mgr. Blanka Matějková": [
+                "time": "8:30 - 9:15",
+                "group": "SMa2 - Seminář z matematiky 2.sk."
+            },
             {
                 "week": "Actual",
-                "class_name": "6.C",
-                "subject": "Anglický jazyk",
-                "subject_abbrev": "Aj",
-                "teacher_abbrev": "MA",
-                "room": "uVv - výtvarná výchova (1.patro)",
-                "room_abbrev": "uVv",
-                "day": "21.12.2026 (pondělí)",
-                "time": "2 (8:35 - 9:20)",
-                "group": "A2 - angličtináři sk.2"
-            }
-        ],
-        "Mgr. Šárka Bartošová Viková": [
-            {
-                "week": "Actual",
-                "class_name": "6.C",
-                "subject": "Anglický jazyk",
-                "subject_abbrev": "Aj",
-                "teacher_abbrev": "BŠ",
-                "room": "J3 - jazyková Aj (3.patro)",
-                "room_abbrev": "J3",
+                "class_name": "3.B",
+                "subject": "Seminář z matematiky",
+                "subject_abbrev": "Ms",
+                "teacher_abbrev": "MD",
+                "room": "J4 - jazyková Aj (3.patro)",
+                "room_abbrev": "J4",
                 "day": "21.12.2026 (pondělí)",
                 "time": "1 (7:45 - 8:30)",
-                "group": "A1 - angličtináři sk.1"
+                "group": "SMa2 - Seminář z matematiky 2.sk."
+            },
+            {
+                "week": "Actual",
+                "class_name": "3.B",
+                "subject": "Seminář z matematiky",
+                "subject_abbrev": "Ms",
+                "teacher_abbrev": "MD",
+                "room": "J4 - jazyková Aj (3.patro)",
+                "room_abbrev": "J4",
+                "day": "21.12.2026 (pondělí)",
+                "time": "8:30 - 9:15",
+                "group": "SMa2 - Seminář z matematiky 2.sk."
+            },
+            {
+                "week": "Actual",
+                "class_name": "5.C",
+                "subject": "Seminář z matematiky",
+                "subject_abbrev": "Ms",
+                "teacher_abbrev": "MD",
+                "room": "J4 - jazyková Aj (3.patro)",
+                "room_abbrev": "J4",
+                "day": "21.12.2026 (pondělí)",
+                "time": "8:30 - 9:15",
+                "group": "SMa2 - Seminář z matematiky 2.sk."
+            },
+            {
+                "week": "Actual",
+                "class_name": "5.C",
+                "subject": "Seminář z matematiky",
+                "subject_abbrev": "Ms",
+                "teacher_abbrev": "MD",
+                "room": "J4 - jazyková Aj (3.patro)",
+                "room_abbrev": "J4",
+                "day": "21.12.2026 (pondělí)",
+                "time": "1 (7:45 - 8:30)",
+                "group": "SMa2 - Seminář z matematiky 2.sk."
             }
-        ]
+        ],
+        "Mgr. Jiří Šimánek": [],
+        "Mgr. Iva Benešová": [],
+        "Mgr. Miloš Chlumský": []
     }
 }
