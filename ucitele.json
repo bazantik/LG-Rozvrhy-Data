@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-21T01:14:52Z",
+    "last_updated": "2026-12-21T13:02:57Z",
     "days_off": {
         "Actual": {
             "2": "Vánoční prázdniny",
@@ -378,8 +378,8 @@
             {
                 "week": "Actual",
                 "class_name": "1.B",
-                "subject": "Fyzika",
-                "subject_abbrev": "F",
+                "subject": "Matematika",
+                "subject_abbrev": "M",
                 "teacher_abbrev": "VA",
                 "room": "1B - kmenová třídy 1.B (přízemí)",
                 "room_abbrev": "1B",
